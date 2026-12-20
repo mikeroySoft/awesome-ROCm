@@ -94,6 +94,7 @@ The building blocks — what makes everything above fast.
 - [rocWMMA](https://github.com/ROCm/rocWMMA) — Wave Matrix Multiply Accumulate — low-level access to AMD matrix cores.
 - [composable_kernel](https://github.com/ROCm/composable_kernel) — High-performance fused kernels for ML ops. MIOpen is built on top of this.
 - [RCCL](https://github.com/ROCm/rccl) — ROCm Communication Collectives Library (all-reduce, broadcast, etc.). The NCCL equivalent for multi-GPU/multi-node training.
+- [zipsr-adamw](https://github.com/a2o-labs/zipsr-adamw) — Masterless BF16 + 4-bit stochastic-rounded AdamW optimizer with native ROCm Triton v3 kernels (Apache-2.0).
 
 ---
 
